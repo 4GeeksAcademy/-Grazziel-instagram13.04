@@ -1,0 +1,38 @@
+.post {
+    background: white;
+    border: 2px solid black;
+    padding: 5px;
+    margin: 0px auto;
+    width: 528px;
+}
+
+.post-header {
+    padding-top: -20px;
+    display: flex;
+    flex-direction: row;
+    font-size: xx-large;
+}
+
+.tema {
+    flex-direction: column;
+    font-size: small;
+    margin-top: -20px;
+    padding: 10px;
+}
+
+.fa-solid {
+    left: 0;
+    margin-left: auto;
+}
+
+
+.logo-1 {
+    padding-bottom: 10px;
+    display: flex;
+    flex-direction: row;
+    font-size: xx-large;
+}
+
+.logo-1 i:last-child {
+    margin-left: auto;
+}
